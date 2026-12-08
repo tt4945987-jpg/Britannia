@@ -1,31 +1,19 @@
-BRITANNIA TRAINING HUB — STATIC WEBSITE
+<title>Britannia | Fresh Yo Fry – Official Website</title>
 
-Files:
-- index.html       Home page
-- programs.html    Training programs
-- resources.html   Learning resources
-- about.html       About the training hub
-- contact.html     Contact form (front-end email draft only)
-- styles.css       Shared responsive styles
-- script.js        Mobile menu, year and contact form behavior
-- assets/          Britannia logo image
+<meta name="description" content="Discover Britannia Fresh Yo Fry. Explore our brand, products, updates and exciting snack experiences.">
 
-HOW TO RUN:
-1. Extract the ZIP file.
-2. Keep the HTML files, styles.css, script.js and assets folder together.
-3. Double-click index.html to open the website in a browser.
+<meta name="keywords" content="Britannia, Fresh Yo Fry, Britannia snacks, snacks, food brand, crispy snacks">
 
-NO DATABASE / NO BACKEND:
-This is a static HTML, CSS and JavaScript website. It does not need a database,
-login system, PHP, Node.js or any server-side code. The contact form only
-prepares an email draft using the visitor's default email application; it
-does not store or transmit submissions.
+<meta name="author" content="Britannia">
 
-CUSTOMIZATION:
-- Replace sample training descriptions with approved Britannia content.
-- Update the contact details and email address in contact.html.
-- Add approved PDFs/videos to the resources page as needed.
+<meta name="robots" content="index, follow">
 
-BRANDING NOTE:
-This is a website concept using the logo artwork supplied in the conversation.
-It is not presented as an official Britannia corporate website.
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta charset="UTF-8">
+
+<meta property="og:title" content="Britannia – Fresh Yo Fry">
+
+<meta property="og:description" content="Explore Britannia Fresh Yo Fry and discover more about our brand.">
+
+<meta property="og:type" content="website">
